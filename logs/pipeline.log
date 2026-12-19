@@ -1,0 +1,20 @@
+2026-12-19 14:29:10,078 | INFO | extract | REQUEST day=2026-11-03 page=1 status=503 attempt=1
+2026-12-19 14:29:10,080 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=2 sleep=0.608s reason=exponential_backoff+jitter
+2026-12-19 14:29:12,718 | INFO | extract | REQUEST day=2026-11-03 page=1 status=200 attempt=2
+2026-12-19 14:29:12,720 | INFO | extract | SAVED bronze file=bronze\2026-11-03\page_1.json items=20
+2026-12-19 14:29:14,775 | INFO | extract | REQUEST day=2026-11-03 page=2 status=503 attempt=1
+2026-12-19 14:29:14,775 | WARNING | extract | RETRY day=2026-11-03 page=2 next_attempt=2 sleep=0.650s reason=exponential_backoff+jitter
+2026-12-19 14:29:17,511 | INFO | extract | REQUEST day=2026-11-03 page=2 status=200 attempt=2
+2026-12-19 14:29:17,516 | INFO | extract | SAVED bronze file=bronze\2026-11-03\page_2.json items=20
+2026-12-19 14:29:19,558 | INFO | extract | REQUEST day=2026-11-03 page=3 status=503 attempt=1
+2026-12-19 14:29:19,558 | WARNING | extract | RETRY day=2026-11-03 page=3 next_attempt=2 sleep=0.924s reason=exponential_backoff+jitter
+2026-12-19 14:29:22,525 | INFO | extract | REQUEST day=2026-11-03 page=3 status=200 attempt=2
+2026-12-19 14:29:22,537 | INFO | extract | SAVED bronze file=bronze\2026-11-03\page_3.json items=20
+2026-12-19 14:29:24,578 | INFO | extract | REQUEST day=2026-11-03 page=4 status=200 attempt=1
+2026-12-19 14:29:24,581 | INFO | extract | SAVED bronze file=bronze\2026-11-03\page_4.json items=20
+2026-12-19 14:29:26,650 | INFO | extract | REQUEST day=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 14:29:26,654 | INFO | extract | SAVED bronze file=bronze\2026-11-03\page_5.json items=16
+2026-12-19 14:29:28,706 | INFO | extract | REQUEST day=2026-11-03 page=6 status=429 attempt=1
+2026-12-19 14:29:28,707 | WARNING | extract | RETRY day=2026-11-03 page=6 next_attempt=2 sleep=2.056s reason=Retry-After+jitter
+2026-12-19 14:29:32,829 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=2
+2026-12-19 14:29:32,829 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6

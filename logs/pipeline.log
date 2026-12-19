@@ -22,3 +22,4 @@
 2026-12-19 14:32:24,353 | INFO | transform | GOLD saved=gold\day=2026-11-03\daily_summary.parquet rows=4
 2026-12-19 14:39:07,764 | INFO | transform | SILVER saved=silver\day=2026-11-03\readings.parquet rows=96
 2026-12-19 14:39:07,775 | INFO | transform | GOLD saved=gold\day=2026-11-03\daily_summary.parquet rows=4
+2026-12-19 14:42:18,378 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=4 db=data\warehouse.db

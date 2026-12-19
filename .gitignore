@@ -3,6 +3,8 @@ __pycache__/
 *.pyc
 .env
 data/
+bronze/
+silver/
 *.db
 *.duckdb
 .DS_Store

@@ -18,3 +18,7 @@
 2026-12-19 14:29:28,707 | WARNING | extract | RETRY day=2026-11-03 page=6 next_attempt=2 sleep=2.056s reason=Retry-After+jitter
 2026-12-19 14:29:32,829 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=2
 2026-12-19 14:29:32,829 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6
+2026-12-19 14:32:24,342 | INFO | transform | SILVER saved=silver\day=2026-11-03\readings.parquet rows=96
+2026-12-19 14:32:24,353 | INFO | transform | GOLD saved=gold\day=2026-11-03\daily_summary.parquet rows=4
+2026-12-19 14:39:07,764 | INFO | transform | SILVER saved=silver\day=2026-11-03\readings.parquet rows=96
+2026-12-19 14:39:07,775 | INFO | transform | GOLD saved=gold\day=2026-11-03\daily_summary.parquet rows=4

@@ -1,8 +1,7 @@
 import logging
 from pathlib import Path
 
-LOG_PATH = Path("logs/pipeline.log")
-
+LOG_PATH = Path(__file__).resolve().parent.parent / "logs" / "pipeline.log"
 
 def get_logger(name: str = "pipeline") -> logging.Logger:
     LOG_PATH.parent.mkdir(parents=True, exist_ok=True)

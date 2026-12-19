@@ -25,6 +25,6 @@ class H(BaseHTTPRequestHandler):
         body = json.dumps({"city": CITY, "page": page, "items": data}, ensure_ascii=False).encode()
         self.send_response(200); self.send_header("Content-Type", "application/json"); self.end_headers()
         self.wfile.write(body)
-    def log_message(self, *a): pass
+    def log_message(self, *_): pass
 print(f"API hazırdır: http://localhost:8000/v1/readings  şəhər={CITY}  sensor sayı={len(SENSORS)}")
 HTTPServer(("0.0.0.0", 8000), H).serve_forever()

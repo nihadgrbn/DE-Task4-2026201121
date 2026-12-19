@@ -1,0 +1,20 @@
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    image: de-task4-airflow:2.10.4
+    container_name: airflow_week4
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW_HOME: /tmp/airflow
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW_UID: "50000"
+      API_URL: http://host.docker.internal:8000/v1/readings
+    volumes:
+      - .:/opt/airflow
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: standalone

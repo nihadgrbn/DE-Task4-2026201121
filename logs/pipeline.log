@@ -80,3 +80,258 @@
 2026-12-19 14:44:37,831 | INFO | transform | GOLD saved=gold\day=2026-11-03\daily_summary.parquet rows=4
 2026-12-19 14:44:37,869 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=4 db=data\warehouse.db
 2026-12-19 14:44:37,870 | INFO | pipeline | PIPELINE_END day=2026-11-03 total_count=4
+2026-12-19 11:08:18,923 | INFO | extract | REQUEST day=2026-11-03 page=1 status=200 attempt=1
+2026-12-19 11:08:18,930 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_1.json items=20
+2026-12-19 11:08:18,938 | INFO | extract | REQUEST day=2026-11-03 page=2 status=200 attempt=1
+2026-12-19 11:08:18,944 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_2.json items=20
+2026-12-19 11:08:18,950 | INFO | extract | REQUEST day=2026-11-03 page=3 status=200 attempt=1
+2026-12-19 11:08:18,956 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_3.json items=20
+2026-12-19 11:08:18,962 | INFO | extract | REQUEST day=2026-11-03 page=4 status=200 attempt=1
+2026-12-19 11:08:18,968 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_4.json items=20
+2026-12-19 11:08:18,974 | INFO | extract | REQUEST day=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 11:08:18,979 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_5.json items=16
+2026-12-19 11:08:18,985 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=1
+2026-12-19 11:08:18,986 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6
+2026-12-19 11:08:19,140 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-03/readings.parquet rows=96
+2026-12-19 11:08:19,162 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-03/daily_summary.parquet rows=4
+2026-12-19 11:08:19,264 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=4 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:08:46,059 | INFO | extract | REQUEST day=2026-11-01 page=1 status=429 attempt=1
+2026-12-19 11:08:46,060 | WARNING | extract | RETRY day=2026-11-01 page=1 next_attempt=2 sleep=2.009s reason=Retry-After+jitter
+2026-12-19 11:08:48,079 | INFO | extract | REQUEST day=2026-11-01 page=1 status=200 attempt=2
+2026-12-19 11:08:48,083 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-01/page_1.json items=20
+2026-12-19 11:08:48,088 | INFO | extract | REQUEST day=2026-11-01 page=2 status=200 attempt=1
+2026-12-19 11:08:48,091 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-01/page_2.json items=20
+2026-12-19 11:08:48,098 | INFO | extract | REQUEST day=2026-11-01 page=3 status=200 attempt=1
+2026-12-19 11:08:48,102 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-01/page_3.json items=20
+2026-12-19 11:08:48,108 | INFO | extract | REQUEST day=2026-11-01 page=4 status=200 attempt=1
+2026-12-19 11:08:48,112 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-01/page_4.json items=20
+2026-12-19 11:08:48,117 | INFO | extract | REQUEST day=2026-11-01 page=5 status=503 attempt=1
+2026-12-19 11:08:48,117 | WARNING | extract | RETRY day=2026-11-01 page=5 next_attempt=2 sleep=0.918s reason=exponential_backoff+jitter
+2026-12-19 11:08:49,041 | INFO | extract | REQUEST day=2026-11-01 page=5 status=200 attempt=2
+2026-12-19 11:08:49,045 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-01/page_5.json items=16
+2026-12-19 11:08:49,051 | INFO | extract | REQUEST day=2026-11-01 page=6 status=200 attempt=1
+2026-12-19 11:08:49,052 | INFO | extract | DONE_PAGINATION day=2026-11-01 empty_page=6
+2026-12-19 11:08:53,474 | INFO | extract | REQUEST day=2026-11-02 page=1 status=200 attempt=1
+2026-12-19 11:08:53,477 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-02/page_1.json items=20
+2026-12-19 11:08:53,484 | INFO | extract | REQUEST day=2026-11-02 page=2 status=200 attempt=1
+2026-12-19 11:08:53,488 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-02/page_2.json items=20
+2026-12-19 11:08:53,493 | INFO | extract | REQUEST day=2026-11-02 page=3 status=200 attempt=1
+2026-12-19 11:08:53,497 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-02/page_3.json items=20
+2026-12-19 11:08:53,503 | INFO | extract | REQUEST day=2026-11-02 page=4 status=200 attempt=1
+2026-12-19 11:08:53,506 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-02/page_4.json items=20
+2026-12-19 11:08:53,511 | INFO | extract | REQUEST day=2026-11-02 page=5 status=200 attempt=1
+2026-12-19 11:08:53,516 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-02/page_5.json items=16
+2026-12-19 11:08:53,521 | INFO | extract | REQUEST day=2026-11-02 page=6 status=200 attempt=1
+2026-12-19 11:08:53,521 | INFO | extract | DONE_PAGINATION day=2026-11-02 empty_page=6
+2026-12-19 11:08:56,700 | INFO | extract | REQUEST day=2026-11-04 page=1 status=200 attempt=1
+2026-12-19 11:08:56,706 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-04/page_1.json items=20
+2026-12-19 11:08:56,711 | INFO | extract | REQUEST day=2026-11-04 page=2 status=200 attempt=1
+2026-12-19 11:08:56,715 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-04/page_2.json items=20
+2026-12-19 11:08:56,721 | INFO | extract | REQUEST day=2026-11-04 page=3 status=200 attempt=1
+2026-12-19 11:08:56,725 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-04/page_3.json items=20
+2026-12-19 11:08:56,731 | INFO | extract | REQUEST day=2026-11-04 page=4 status=200 attempt=1
+2026-12-19 11:08:56,735 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-04/page_4.json items=20
+2026-12-19 11:08:56,739 | INFO | extract | REQUEST day=2026-11-04 page=5 status=503 attempt=1
+2026-12-19 11:08:56,740 | WARNING | extract | RETRY day=2026-11-04 page=5 next_attempt=2 sleep=0.541s reason=exponential_backoff+jitter
+2026-12-19 11:08:57,287 | INFO | extract | REQUEST day=2026-11-04 page=5 status=200 attempt=2
+2026-12-19 11:08:57,290 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-04/page_5.json items=16
+2026-12-19 11:08:57,295 | INFO | extract | REQUEST day=2026-11-04 page=6 status=200 attempt=1
+2026-12-19 11:08:57,296 | INFO | extract | DONE_PAGINATION day=2026-11-04 empty_page=6
+2026-12-19 11:09:01,070 | INFO | extract | REQUEST day=2026-11-05 page=1 status=200 attempt=1
+2026-12-19 11:09:01,075 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-05/page_1.json items=20
+2026-12-19 11:09:01,081 | INFO | extract | REQUEST day=2026-11-05 page=2 status=200 attempt=1
+2026-12-19 11:09:01,085 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-05/page_2.json items=20
+2026-12-19 11:09:01,089 | INFO | extract | REQUEST day=2026-11-05 page=3 status=429 attempt=1
+2026-12-19 11:09:01,090 | WARNING | extract | RETRY day=2026-11-05 page=3 next_attempt=2 sleep=2.008s reason=Retry-After+jitter
+2026-12-19 11:09:03,105 | INFO | extract | REQUEST day=2026-11-05 page=3 status=200 attempt=2
+2026-12-19 11:09:03,110 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-05/page_3.json items=20
+2026-12-19 11:09:03,116 | INFO | extract | REQUEST day=2026-11-05 page=4 status=503 attempt=1
+2026-12-19 11:09:03,117 | WARNING | extract | RETRY day=2026-11-05 page=4 next_attempt=2 sleep=0.518s reason=exponential_backoff+jitter
+2026-12-19 11:09:03,664 | INFO | extract | REQUEST day=2026-11-05 page=4 status=200 attempt=2
+2026-12-19 11:09:03,668 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-05/page_4.json items=20
+2026-12-19 11:09:03,673 | INFO | extract | REQUEST day=2026-11-05 page=5 status=200 attempt=1
+2026-12-19 11:09:03,691 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-05/page_5.json items=16
+2026-12-19 11:09:03,696 | INFO | extract | REQUEST day=2026-11-05 page=6 status=200 attempt=1
+2026-12-19 11:09:03,697 | INFO | extract | DONE_PAGINATION day=2026-11-05 empty_page=6
+2026-12-19 11:09:07,239 | INFO | extract | REQUEST day=2026-11-06 page=1 status=200 attempt=1
+2026-12-19 11:09:07,243 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-06/page_1.json items=20
+2026-12-19 11:09:07,249 | INFO | extract | REQUEST day=2026-11-06 page=2 status=200 attempt=1
+2026-12-19 11:09:07,253 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-06/page_2.json items=20
+2026-12-19 11:09:07,258 | INFO | extract | REQUEST day=2026-11-06 page=3 status=200 attempt=1
+2026-12-19 11:09:07,263 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-06/page_3.json items=20
+2026-12-19 11:09:07,268 | INFO | extract | REQUEST day=2026-11-06 page=4 status=200 attempt=1
+2026-12-19 11:09:07,272 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-06/page_4.json items=20
+2026-12-19 11:09:07,277 | INFO | extract | REQUEST day=2026-11-06 page=5 status=200 attempt=1
+2026-12-19 11:09:07,281 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-06/page_5.json items=16
+2026-12-19 11:09:07,285 | INFO | extract | REQUEST day=2026-11-06 page=6 status=200 attempt=1
+2026-12-19 11:09:07,286 | INFO | extract | DONE_PAGINATION day=2026-11-06 empty_page=6
+2026-12-19 11:09:10,664 | INFO | extract | REQUEST day=2026-11-07 page=1 status=200 attempt=1
+2026-12-19 11:09:10,668 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-07/page_1.json items=20
+2026-12-19 11:09:10,674 | INFO | extract | REQUEST day=2026-11-07 page=2 status=200 attempt=1
+2026-12-19 11:09:10,678 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-07/page_2.json items=20
+2026-12-19 11:09:10,684 | INFO | extract | REQUEST day=2026-11-07 page=3 status=200 attempt=1
+2026-12-19 11:09:10,688 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-07/page_3.json items=20
+2026-12-19 11:09:10,695 | INFO | extract | REQUEST day=2026-11-07 page=4 status=200 attempt=1
+2026-12-19 11:09:10,699 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-07/page_4.json items=20
+2026-12-19 11:09:10,705 | INFO | extract | REQUEST day=2026-11-07 page=5 status=503 attempt=1
+2026-12-19 11:09:10,706 | WARNING | extract | RETRY day=2026-11-07 page=5 next_attempt=2 sleep=0.917s reason=exponential_backoff+jitter
+2026-12-19 11:09:11,630 | INFO | extract | REQUEST day=2026-11-07 page=5 status=200 attempt=2
+2026-12-19 11:09:11,633 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-07/page_5.json items=16
+2026-12-19 11:09:11,638 | INFO | extract | REQUEST day=2026-11-07 page=6 status=200 attempt=1
+2026-12-19 11:09:11,639 | INFO | extract | DONE_PAGINATION day=2026-11-07 empty_page=6
+2026-12-19 11:09:16,610 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-01/readings.parquet rows=96
+2026-12-19 11:09:16,697 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-01/daily_summary.parquet rows=4
+2026-12-19 11:09:20,446 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-02/readings.parquet rows=96
+2026-12-19 11:09:20,468 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-02/daily_summary.parquet rows=4
+2026-12-19 11:09:24,272 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-04/readings.parquet rows=96
+2026-12-19 11:09:24,336 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-04/daily_summary.parquet rows=4
+2026-12-19 11:09:28,478 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-05/readings.parquet rows=96
+2026-12-19 11:09:28,541 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-05/daily_summary.parquet rows=4
+2026-12-19 11:09:32,604 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-06/readings.parquet rows=96
+2026-12-19 11:09:32,659 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-06/daily_summary.parquet rows=4
+2026-12-19 11:09:36,175 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-07/readings.parquet rows=96
+2026-12-19 11:09:36,200 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-07/daily_summary.parquet rows=4
+2026-12-19 11:09:40,714 | INFO | load | LOAD day=2026-11-01 upserted=4 total_count=8 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:09:44,017 | INFO | load | LOAD day=2026-11-02 upserted=4 total_count=12 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:09:47,477 | INFO | load | LOAD day=2026-11-04 upserted=4 total_count=16 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:09:50,992 | INFO | load | LOAD day=2026-11-05 upserted=4 total_count=20 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:09:54,526 | INFO | load | LOAD day=2026-11-06 upserted=4 total_count=24 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:09:57,859 | INFO | load | LOAD day=2026-11-07 upserted=4 total_count=28 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:20:53,812 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=1 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177d086d0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:20:53,813 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=2 sleep=0.896s reason=network_error:ConnectionError
+2026-12-19 11:20:54,721 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=2 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177d09d50>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:20:54,722 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=3 sleep=1.169s reason=network_error:ConnectionError
+2026-12-19 11:20:55,894 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=3 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177d0b7d0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:20:55,895 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=4 sleep=2.221s reason=network_error:ConnectionError
+2026-12-19 11:20:58,127 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=4 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177d15310>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:20:58,128 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=5 sleep=4.071s reason=network_error:ConnectionError
+2026-12-19 11:21:02,215 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=5 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177ef5e10>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:02,216 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=6 sleep=8.342s reason=network_error:ConnectionError
+2026-12-19 11:21:10,564 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=6 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177d247d0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:10,565 | ERROR | extract | FAILED day=2026-11-03 page=1 after 6 attempts
+2026-12-19 11:21:20,912 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=1 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177dbebd0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:20,913 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=2 sleep=0.914s reason=network_error:ConnectionError
+2026-12-19 11:21:21,830 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=2 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177df4310>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:21,831 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=3 sleep=1.102s reason=network_error:ConnectionError
+2026-12-19 11:21:22,939 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=3 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177dbfbd0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:22,940 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=4 sleep=2.236s reason=network_error:ConnectionError
+2026-12-19 11:21:25,186 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=4 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177df6750>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:25,188 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=5 sleep=4.204s reason=network_error:ConnectionError
+2026-12-19 11:21:29,397 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=5 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177d160d0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:29,398 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=6 sleep=8.394s reason=network_error:ConnectionError
+2026-12-19 11:21:37,797 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=6 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177dfe050>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:37,797 | ERROR | extract | FAILED day=2026-11-03 page=1 after 6 attempts
+2026-12-19 11:21:48,910 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=1 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177de7a50>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:48,910 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=2 sleep=0.763s reason=network_error:ConnectionError
+2026-12-19 11:21:49,677 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=2 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177de4490>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:49,678 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=3 sleep=1.157s reason=network_error:ConnectionError
+2026-12-19 11:21:50,843 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=3 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177df0f90>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:50,845 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=4 sleep=2.101s reason=network_error:ConnectionError
+2026-12-19 11:21:52,950 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=4 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177dfe810>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:52,951 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=5 sleep=4.188s reason=network_error:ConnectionError
+2026-12-19 11:21:57,147 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=5 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177c23610>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:21:57,148 | WARNING | extract | RETRY day=2026-11-03 page=1 next_attempt=6 sleep=8.388s reason=network_error:ConnectionError
+2026-12-19 11:22:05,541 | WARNING | extract | ERROR day=2026-11-03 page=1 attempt=6 error=HTTPConnectionPool(host='host.docker.internal', port=8000): Max retries exceeded with url: /v1/readings?date=2026-11-03&page=1&per_page=20 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fd177c23bd0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+2026-12-19 11:22:05,541 | ERROR | extract | FAILED day=2026-11-03 page=1 after 6 attempts
+2026-12-19 11:24:29,711 | INFO | extract | REQUEST day=2026-11-03 page=1 status=200 attempt=1
+2026-12-19 11:24:29,715 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_1.json items=20
+2026-12-19 11:24:29,718 | INFO | extract | REQUEST day=2026-11-03 page=2 status=200 attempt=1
+2026-12-19 11:24:29,723 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_2.json items=20
+2026-12-19 11:24:29,726 | INFO | extract | REQUEST day=2026-11-03 page=3 status=200 attempt=1
+2026-12-19 11:24:29,730 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_3.json items=20
+2026-12-19 11:24:29,733 | INFO | extract | REQUEST day=2026-11-03 page=4 status=200 attempt=1
+2026-12-19 11:24:29,737 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_4.json items=20
+2026-12-19 11:24:29,740 | INFO | extract | REQUEST day=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 11:24:29,745 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_5.json items=16
+2026-12-19 11:24:29,749 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=1
+2026-12-19 11:24:29,750 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6
+2026-12-19 11:24:29,898 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-03/readings.parquet rows=96
+2026-12-19 11:24:29,925 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-03/daily_summary.parquet rows=4
+2026-12-19 11:24:30,063 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=28 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:24:30,522 | INFO | extract | REQUEST day=2026-12-18 page=1 status=200 attempt=1
+2026-12-19 11:24:30,526 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-18/page_1.json items=20
+2026-12-19 11:24:30,714 | INFO | extract | REQUEST day=2026-12-18 page=2 status=200 attempt=1
+2026-12-19 11:24:30,718 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-18/page_2.json items=20
+2026-12-19 11:24:30,885 | INFO | extract | REQUEST day=2026-12-18 page=3 status=503 attempt=1
+2026-12-19 11:24:30,886 | WARNING | extract | RETRY day=2026-12-18 page=3 next_attempt=2 sleep=0.881s reason=exponential_backoff+jitter
+2026-12-19 11:24:31,958 | INFO | extract | REQUEST day=2026-12-18 page=3 status=200 attempt=2
+2026-12-19 11:24:31,963 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-18/page_3.json items=20
+2026-12-19 11:24:32,137 | INFO | extract | REQUEST day=2026-12-18 page=4 status=200 attempt=1
+2026-12-19 11:24:32,141 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-18/page_4.json items=20
+2026-12-19 11:24:32,305 | INFO | extract | REQUEST day=2026-12-18 page=5 status=200 attempt=1
+2026-12-19 11:24:32,309 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-18/page_5.json items=16
+2026-12-19 11:24:32,474 | INFO | extract | REQUEST day=2026-12-18 page=6 status=429 attempt=1
+2026-12-19 11:24:32,475 | WARNING | extract | RETRY day=2026-12-18 page=6 next_attempt=2 sleep=2.176s reason=Retry-After+jitter
+2026-12-19 11:24:34,834 | INFO | extract | REQUEST day=2026-12-18 page=6 status=200 attempt=2
+2026-12-19 11:24:34,835 | INFO | extract | DONE_PAGINATION day=2026-12-18 empty_page=6
+2026-12-19 11:24:38,377 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-12-18/readings.parquet rows=96
+2026-12-19 11:24:38,400 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-12-18/daily_summary.parquet rows=4
+2026-12-19 11:24:41,728 | INFO | load | LOAD day=2026-12-18 upserted=4 total_count=32 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:36:46,774 | INFO | extract | REQUEST day=2026-11-03 page=1 status=200 attempt=1
+2026-12-19 11:36:46,779 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_1.json items=20
+2026-12-19 11:36:46,784 | INFO | extract | REQUEST day=2026-11-03 page=2 status=200 attempt=1
+2026-12-19 11:36:46,796 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_2.json items=20
+2026-12-19 11:36:46,801 | INFO | extract | REQUEST day=2026-11-03 page=3 status=200 attempt=1
+2026-12-19 11:36:46,810 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_3.json items=20
+2026-12-19 11:36:46,817 | INFO | extract | REQUEST day=2026-11-03 page=4 status=200 attempt=1
+2026-12-19 11:36:46,829 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_4.json items=20
+2026-12-19 11:36:46,837 | INFO | extract | REQUEST day=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 11:36:46,843 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_5.json items=16
+2026-12-19 11:36:46,846 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=1
+2026-12-19 11:36:46,846 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6
+2026-12-19 11:36:46,970 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-03/readings.parquet rows=96
+2026-12-19 11:36:46,991 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-03/daily_summary.parquet rows=4
+2026-12-19 11:36:47,101 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=32 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:43:44,743 | INFO | extract | REQUEST day=2026-11-03 page=1 status=200 attempt=1
+2026-12-19 11:43:44,747 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_1.json items=20
+2026-12-19 11:43:44,751 | INFO | extract | REQUEST day=2026-11-03 page=2 status=200 attempt=1
+2026-12-19 11:43:44,756 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_2.json items=20
+2026-12-19 11:43:44,759 | INFO | extract | REQUEST day=2026-11-03 page=3 status=200 attempt=1
+2026-12-19 11:43:44,763 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_3.json items=20
+2026-12-19 11:43:44,766 | INFO | extract | REQUEST day=2026-11-03 page=4 status=200 attempt=1
+2026-12-19 11:43:44,769 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_4.json items=20
+2026-12-19 11:43:44,772 | INFO | extract | REQUEST day=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 11:43:44,776 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_5.json items=16
+2026-12-19 11:43:44,779 | INFO | extract | REQUEST day=2026-11-03 page=6 status=503 attempt=1
+2026-12-19 11:43:44,779 | WARNING | extract | RETRY day=2026-11-03 page=6 next_attempt=2 sleep=0.726s reason=exponential_backoff+jitter
+2026-12-19 11:43:45,508 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=2
+2026-12-19 11:43:45,509 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6
+2026-12-19 11:43:45,620 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-03/readings.parquet rows=96
+2026-12-19 11:43:45,642 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-03/daily_summary.parquet rows=4
+2026-12-19 11:43:45,749 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=32 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:45:12,590 | INFO | extract | REQUEST day=2026-12-19 page=1 status=200 attempt=1
+2026-12-19 11:45:12,594 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-19/page_1.json items=20
+2026-12-19 11:45:12,775 | INFO | extract | REQUEST day=2026-12-19 page=2 status=200 attempt=1
+2026-12-19 11:45:12,779 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-19/page_2.json items=20
+2026-12-19 11:45:12,936 | INFO | extract | REQUEST day=2026-12-19 page=3 status=503 attempt=1
+2026-12-19 11:45:12,936 | WARNING | extract | RETRY day=2026-12-19 page=3 next_attempt=2 sleep=0.528s reason=exponential_backoff+jitter
+2026-12-19 11:45:13,669 | INFO | extract | REQUEST day=2026-12-19 page=3 status=200 attempt=2
+2026-12-19 11:45:13,673 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-19/page_3.json items=20
+2026-12-19 11:45:13,836 | INFO | extract | REQUEST day=2026-12-19 page=4 status=200 attempt=1
+2026-12-19 11:45:13,841 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-19/page_4.json items=20
+2026-12-19 11:45:14,009 | INFO | extract | REQUEST day=2026-12-19 page=5 status=503 attempt=1
+2026-12-19 11:45:14,010 | WARNING | extract | RETRY day=2026-12-19 page=5 next_attempt=2 sleep=0.790s reason=exponential_backoff+jitter
+2026-12-19 11:45:14,971 | INFO | extract | REQUEST day=2026-12-19 page=5 status=429 attempt=2
+2026-12-19 11:45:14,972 | WARNING | extract | RETRY day=2026-12-19 page=5 next_attempt=3 sleep=2.058s reason=Retry-After+jitter
+2026-12-19 11:45:17,227 | INFO | extract | REQUEST day=2026-12-19 page=5 status=200 attempt=3
+2026-12-19 11:45:17,231 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-12-19/page_5.json items=16
+2026-12-19 11:45:17,398 | INFO | extract | REQUEST day=2026-12-19 page=6 status=200 attempt=1
+2026-12-19 11:45:17,399 | INFO | extract | DONE_PAGINATION day=2026-12-19 empty_page=6
+2026-12-19 11:45:20,658 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-12-19/readings.parquet rows=96
+2026-12-19 11:45:20,679 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-12-19/daily_summary.parquet rows=4
+2026-12-19 11:45:24,046 | INFO | load | LOAD day=2026-12-19 upserted=4 total_count=36 db=/opt/airflow/data/warehouse.db
+2026-12-19 11:57:57,971 | INFO | extract | REQUEST day=2026-11-03 page=1 status=200 attempt=1
+2026-12-19 11:57:57,976 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_1.json items=20
+2026-12-19 11:57:57,979 | INFO | extract | REQUEST day=2026-11-03 page=2 status=200 attempt=1
+2026-12-19 11:57:57,983 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_2.json items=20
+2026-12-19 11:57:57,986 | INFO | extract | REQUEST day=2026-11-03 page=3 status=200 attempt=1
+2026-12-19 11:57:57,991 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_3.json items=20
+2026-12-19 11:57:57,995 | INFO | extract | REQUEST day=2026-11-03 page=4 status=200 attempt=1
+2026-12-19 11:57:57,999 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_4.json items=20
+2026-12-19 11:57:58,002 | INFO | extract | REQUEST day=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 11:57:58,007 | INFO | extract | SAVED bronze file=/opt/airflow/bronze/2026-11-03/page_5.json items=16
+2026-12-19 11:57:58,011 | INFO | extract | REQUEST day=2026-11-03 page=6 status=200 attempt=1
+2026-12-19 11:57:58,012 | INFO | extract | DONE_PAGINATION day=2026-11-03 empty_page=6
+2026-12-19 11:57:58,123 | INFO | transform | SILVER saved=/opt/airflow/silver/day=2026-11-03/readings.parquet rows=96
+2026-12-19 11:57:58,143 | INFO | transform | GOLD saved=/opt/airflow/gold/day=2026-11-03/daily_summary.parquet rows=4
+2026-12-19 11:57:58,243 | INFO | load | LOAD day=2026-11-03 upserted=4 total_count=36 db=/opt/airflow/data/warehouse.db

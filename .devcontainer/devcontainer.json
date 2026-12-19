@@ -1,0 +1,22 @@
+{
+  "name": "DE Task 4 Airflow",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "airflow",
+  "workspaceFolder": "/opt/airflow",
+  "shutdownAction": "stopCompose",
+  "overrideCommand": false,
+  "forwardPorts": [8080],
+  "remoteUser": "airflow",
+  "overrideCommand": true,
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/home/airflow/.local/bin/python"
+      }
+    }
+  }
+}
